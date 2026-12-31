@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt lịch – Mèo Mập Pet Spa</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Mèo Mập Pet Spa</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#dich-vu">Dịch vụ</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-lich.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-cta" href="dat-lich.html">Đặt lịch ngay</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt lịch chăm sóc</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="booking-form" method="post" action="xac-nhan.html">
+      meth
+      <p>
+        <label for="ho-ten">Tên chủ nuôi</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="">Số điện thoại</label>
+        <input type="tel" name="dien_thoai" id="dien-thoai" pattern="0[0-9]{9}" required>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-hen">Ngày hẹn</label>
+        <input type="date" id="ngay-hen" name="ngay_hen" required>
+      </p>
+      <p>
+        <label for="dich-vu-chon">Dịch vụ</label>
+        <select id="dich-vu-chon" name="dich_vu" required>
+          <option value="">-- Chọn --</option>
+            <optgroup label="Gói dịch vụ">
+              <option value="tam-say">Tắm sấy</option>
+              <option value="cat-tia">Cắt tỉa</option>
+              <option value="kham">Khám sức khoẻ</option>
+            </optgroup>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="">Số thú cưng</label>
+        <input type="number" name="so_thu" id="so-thu" min="1" max="3" value="1">
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_thu -->
+      </p>
+      <p>
+        Cân nặng:
+        <input type="radio" id="can-nang-nho" name="can_nang" value="nho" checked> <label for="can-nang-nho">Dưới 5 kg</label>
+        <input type="radio" id="can-nang-vua" name="can_nang" value="vua" checked> <label for="can-nang-nho">5-15 kg</label>
+        <input type="radio" id="can-nang-lon" name="can_nang" value="lon" checked> <label for="can-nang-nho">Trên 5 kg</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio 5–15 kg, Trên 15 kg -->
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-don" name="them" value="don"> <label for="them-don">Đón tận nhà</label>
+        <input type="checkbox" id="them-no" name="them" value="no"> <label for="them-no">Thắt nơ</label>
+      </p>
+      <p>
+        <label for="">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" rows="4" maxlength="200"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="200" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+        <button type="submit">Đặt lịch</button>
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Mèo Mập Pet Spa</h3>
+          <p>Mèo Mập Pet Spa – 45 Trần Duy Hưng, Hà Nội</p>
+          <p><a href="https://www.facebook.com/meomap.demo" target="_blank" rel="noopener">Facebook Mèo Mập Pet Spa</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter">
+            <label for="">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>

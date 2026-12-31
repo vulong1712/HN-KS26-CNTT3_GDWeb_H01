@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mèo Mập Pet Spa - Chăm sóc thú cưng</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Mèo Mập Pet Spa</a>
+      <nav class="main-nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#dich-vu">Dịch vụ</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-lich.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-cta" href="dat-lich.html">Đặt lịch ngay</a>
+    </div>
+  </header>
+
+  <main class="container"> <!-- doi thanh main -->
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Thú cưng sạch thơm, chủ yên tâm</h1>
+        <p>Tắm sấy, cắt tỉa, khám sức khỏe cho chó mèo. Đón tận nhà trong nội thành.</p>
+        <a class="btn" href="#dich-vu">Xem dịch vụ</a>
+      </div>
+      <img class="hero-img" src="images/hero.jpg" alt="Ảnh giới thiệu Mèo Mập Pet Spa" width="640" height="420">
+    </div>
+
+    <section id="dich-vu">
+      <h2 class="section-title">Dịch vụ nổi bật</h2>
+      <div class="card-list">
+        <article class="card">
+          <div class="card-img">
+            <img src="images/dich-vu-1.jpg" alt="Ảnh gới thiệu tắm sấy thơm" width="600" height="400">
+            <span class="badge">-20%</span>
+          </div>
+          <div class="card-body">
+            <h3>Tắm sấy thơm</h3>
+            <p>Sữa tắm hữu cơ, sấy khô, chải lông.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="images/dich-vu-2.jpg" alt="Ảnh giới thiệu cắt tỉa tạo kiểu" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h3>Cắt tỉa tạo kiểu</h3>
+            <p>Tạo kiểu theo giống, cắt móng, vệ sinh tai.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="images/dich-vu-3.jpg" alt="Ảnh giới thiệU khám sức khoẻ" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h3>Khám sức khỏe</h3>
+            <p>Bác sĩ thú y kiểm tra tổng quát.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="images/dich-vu-4.jpg" alt="Lưu trú cuối tuần" width="600" height="400">
+          </div>
+          <div class="card-body">
+            <h3>Lưu trú cuối tuần</h3>
+            <p>Phòng riêng có điều hòa, camera.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bang-gia">
+      <h2 class="section-title">Bảng giá</h2>
+      <caption>Bảng giá dịch vụ theo cân nặng</caption>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Dịch vụ</th>
+            <th scope="col">Cân nặng</th>
+            <th scope="col">Giá(đồng)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Tắm sấy</td>
+            <td>Dưới 5 kg</td>
+            <td>120.000</td>
+          </tr>
+          <tr>
+            <td>Từ 5kg</td>
+            <td>180.000</td>
+          </tr>
+          <tr>
+            <td rowspan="2">Cắt tỉa lông</td>
+            <td>Dưới 5kg</td>
+            <td>200.000</td>
+          </tr>
+          <tr>
+            <td>Từ 5kg</td>
+            <td>280.000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Giá đã gồm vệ sinh tai và cắt móng</td>
+          </tr>
+        </tfoot>
+      </table>
+      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
+    </section>
+  </main>
+
+  <footer class="site-footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Mèo Mập Pet Spa</h3>
+          <p>Mèo Mập Pet Spa – 45 Trần Duy Hưng, Hà Nội</p>
+          <p><a href="https://www.facebook.com/meomap.demo" target="_blank" rel="noopener" >Facebook Mèo Mập Pet Spa</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter" method="post" action="dang-ky-tin.html">
+            <label for="email-tin">Nhận ưu đãi qua email</label>
+            <input type="email" name="email" id="email-tin" placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>
